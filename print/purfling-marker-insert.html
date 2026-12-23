@@ -13,14 +13,14 @@
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { font-family: Inter, sans-serif; font-size: 9.2pt; line-height: 1.45; color: #1a1a1a; }
+  body { font-family: Inter, sans-serif; font-size: 8.9pt; line-height: 1.42; color: #1a1a1a; }
   .page { width: 210mm; height: 297mm; padding: 11mm 15mm 0; display: flex; flex-direction: column; overflow: hidden; }
   .page > * { flex-shrink: 0; }
   h1, h2 { font-family: 'Playfair Display', serif; font-weight: 400; }
   h2 { font-size: 15pt; margin-bottom: 2.2mm; padding-bottom: 1.5mm; border-bottom: 0.5mm solid #b8860b; }
   h3 { font-size: 9.2pt; font-weight: 700; margin: 3mm 0 0.8mm; }
   p + p { margin-top: 1.6mm; }
-  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm; margin-top: 9mm; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm; margin-top: 7mm; }
 
   header { display: flex; align-items: center; justify-content: space-between; }
   header h1 { font-size: 32pt; line-height: 1.1; }
@@ -46,8 +46,8 @@
   li.dot::before { content: ''; position: absolute; left: 0; top: 1.7mm; width: 1.4mm; height: 1.4mm; border-radius: 50%; background: #b8860b; }
 
   table { border-collapse: collapse; width: 100%; }
-  th, td { text-align: left; vertical-align: top; padding: 1.8mm 0; border-bottom: 0.2mm solid #e5e7eb; }
-  th { font-weight: 700; width: 27mm; padding-right: 3mm; }
+  th, td { text-align: left; vertical-align: top; padding: 1.5mm 0; border-bottom: 0.2mm solid #e5e7eb; }
+  th { font-weight: 700; width: 24mm; padding-right: 3mm; }
   .provenance { margin-top: auto; padding: 4mm 0; color: #4b5563; font-style: italic; text-align: center; }
   footer { margin: 0 -15mm; background: #f5f5f0; padding: 4.5mm 15mm 5.5mm; display: flex; justify-content: space-between; align-items: flex-end; }
   footer .name { font-family: 'Playfair Display', serif; font-size: 13pt; }
@@ -70,12 +70,13 @@
     <section>
       <h2>Specification</h2>
       <table>
-        <tr><th>Body</th><td>Solid brass</td></tr>
-        <tr><th>Working face</th><td>Slightly convex, central relief channel: bears at two points</td></tr>
-        <tr><th>Blades</th><td>Two, 0.7&nbsp;mm thick, single 25° bevel, cutting edge on the flat face. Supplied unsharpened</td></tr>
+        <tr><th>Body</th><td>Brass, 80&nbsp;mm long, 11&nbsp;×&nbsp;13.5&nbsp;mm section</td></tr>
+        <tr><th>Working face</th><td>Convex, R&nbsp;≈&nbsp;8&nbsp;mm, with a 2&nbsp;mm&nbsp;×&nbsp;1&nbsp;mm relief slot up to the shaft: bears on two strips</td></tr>
+        <tr><th>Blades</th><td>Two, O1 tool steel, hardened to ~60&nbsp;HRC. 23&nbsp;×&nbsp;3.6&nbsp;×&nbsp;0.7&nbsp;mm, rounded tip, single 25° bevel, cutting edge on the flat face. Supplied ground, not honed</td></tr>
         <tr><th>Line spacing</th><td>1.4&nbsp;mm as supplied (for 1.5&nbsp;mm purfling), or set by a spacer</td></tr>
-        <tr><th>Margin</th><td>Thumbwheel on a fine screw, 0.5&nbsp;mm per turn, with locking knob</td></tr>
-        <tr><th>Blade clamp</th><td>Single screw, 2&nbsp;mm hex key (supplied)</td></tr>
+        <tr><th>Margin</th><td>10&nbsp;mm knurled thumbwheel on an M3&nbsp;×&nbsp;0.5 screw: 0.5&nbsp;mm per turn</td></tr>
+        <tr><th>Margin lock</th><td>M6 knurled knob; a steel push rod bears on a flat on the shaft, which also keeps it from rotating</td></tr>
+        <tr><th>Blade clamp</th><td>M4 grub screw, 2&nbsp;mm hex key (supplied)</td></tr>
         <tr><th>Case</th><td>Fitted, hinged, magnetic catch</td></tr>
       </table>
     </section>
@@ -91,6 +92,12 @@
           <li><span class="num">5</span><div>Blade clamp screw</div></li>
         </ol>
       </div>
+      <h3 style="margin-top:6mm">Before first use</h3>
+      <ul>
+        <li class="dot">Finish-grind and hone the blades to suit your work.</li>
+        <li class="dot">The edges of the relief channel may need a light deburr.</li>
+        <li class="dot">Check that the brass face won't mark your work.</li>
+      </ul>
     </section>
   </div>
 
@@ -105,12 +112,6 @@
         <b>Always release the locking knob before turning the thumbwheel</b>
         Turning against the lock can damage the tool. The knob must be done up for the marker to fit the case.
       </div>
-      <h3>Before first use</h3>
-      <ul>
-        <li class="dot">Sharpen the blades to suit your work.</li>
-        <li class="dot">The edges of the relief channel may need a light deburr.</li>
-        <li class="dot">Check that the brass face won't mark your work.</li>
-      </ul>
     </section>
     <section>
       <h2>Blade configurations</h2>
