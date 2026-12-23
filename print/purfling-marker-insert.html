@@ -13,25 +13,25 @@
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { font-family: Inter, sans-serif; font-size: 8.5pt; line-height: 1.4; color: #1a1a1a; }
+  body { font-family: Inter, sans-serif; font-size: 9.2pt; line-height: 1.45; color: #1a1a1a; }
   .page { width: 210mm; height: 297mm; padding: 11mm 15mm 0; display: flex; flex-direction: column; overflow: hidden; }
   .page > * { flex-shrink: 0; }
   h1, h2 { font-family: 'Playfair Display', serif; font-weight: 400; }
-  h2 { font-size: 13pt; margin-bottom: 2.2mm; padding-bottom: 1.5mm; border-bottom: 0.5mm solid #b8860b; }
-  h3 { font-size: 8.6pt; font-weight: 700; margin: 3mm 0 0.8mm; }
+  h2 { font-size: 15pt; margin-bottom: 2.2mm; padding-bottom: 1.5mm; border-bottom: 0.5mm solid #b8860b; }
+  h3 { font-size: 9.2pt; font-weight: 700; margin: 3mm 0 0.8mm; }
   p + p { margin-top: 1.6mm; }
-  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; margin-top: 4mm; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm; margin-top: 9mm; }
 
   header { display: flex; align-items: center; justify-content: space-between; }
-  header h1 { font-size: 28pt; line-height: 1.1; }
+  header h1 { font-size: 32pt; line-height: 1.1; }
   header p { color: #4b5563; font-size: 10pt; }
   .logo { width: 46mm; height: 15.8mm; object-fit: cover; object-view-box: inset(60px 60px 64px 60px); }
 
   .parts { display: flex; gap: 4mm; align-items: center; }
-  .parts img { width: 36mm; flex-shrink: 0; }
-  .parts ol { list-style: none; font-size: 8pt; line-height: 1.35; }
+  .parts img { width: 46mm; flex-shrink: 0; }
+  .parts ol { list-style: none; font-size: 9.2pt; line-height: 1.35; }
   .parts li { display: flex; gap: 2mm; }
-  .parts li + li { margin-top: 1.8mm; }
+  .parts li + li { margin-top: 2.6mm; }
   .num { flex-shrink: 0; width: 4.4mm; height: 4.4mm; border-radius: 50%; background: #1a1a1a; color: #fff; font-size: 7pt; font-weight: 700; display: flex; align-items: center; justify-content: center; }
   .parts b { display: block; }
 
@@ -45,7 +45,11 @@
   li.dot + li.dot { margin-top: 1mm; }
   li.dot::before { content: ''; position: absolute; left: 0; top: 1.7mm; width: 1.4mm; height: 1.4mm; border-radius: 50%; background: #b8860b; }
 
-  footer { margin: 6mm -15mm 0; margin-top: auto; background: #f5f5f0; padding: 4.5mm 15mm 5.5mm; display: flex; justify-content: space-between; align-items: flex-end; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: 1.8mm 0; border-bottom: 0.2mm solid #e5e7eb; }
+  th { font-weight: 700; width: 27mm; padding-right: 3mm; }
+  .provenance { margin-top: auto; padding: 4mm 0; color: #4b5563; font-style: italic; text-align: center; }
+  footer { margin: 0 -15mm; background: #f5f5f0; padding: 4.5mm 15mm 5.5mm; display: flex; justify-content: space-between; align-items: flex-end; }
   footer .name { font-family: 'Playfair Display', serif; font-size: 13pt; }
   footer div { line-height: 1.6; }
   footer .right { text-align: right; color: #4b5563; }
@@ -57,28 +61,34 @@
   <header>
     <div>
       <h1>Purfling Marker</h1>
-      <p>A double-blade purfling marker in solid brass</p>
+      <p>Owner's notes</p>
     </div>
     <img class="logo" src="../public/assets/images/chellilogo.png" alt="Chelli Strings">
   </header>
 
   <div class="row">
     <section>
-      <h2>The marker</h2>
-      <p>Run the working face along the edge and the two blades mark both lines of the purfling channel in one pass. Unlike markers that sit on top of the plate with a small lip over the edge, this one is used with its body hanging below the plate.</p>
-      <p>On violins, violas and cellos it runs against the edge of the plate, whether the plate is loose or already on the body. Viols, which have no overhang, are purfled on the body, and the tool runs against the body itself.</p>
-      <p>The working face is slightly convex with a relief channel down the middle, so it bears on the edge at two points and follows irregular edges without rocking.</p>
+      <h2>Specification</h2>
+      <table>
+        <tr><th>Body</th><td>Solid brass</td></tr>
+        <tr><th>Working face</th><td>Slightly convex, central relief channel: bears at two points</td></tr>
+        <tr><th>Blades</th><td>Two, 0.7&nbsp;mm thick, single 25° bevel, cutting edge on the flat face. Supplied unsharpened</td></tr>
+        <tr><th>Line spacing</th><td>1.4&nbsp;mm as supplied (for 1.5&nbsp;mm purfling), or set by a spacer</td></tr>
+        <tr><th>Margin</th><td>Thumbwheel on a fine screw, 0.5&nbsp;mm per turn, with locking knob</td></tr>
+        <tr><th>Blade clamp</th><td>Single screw, 2&nbsp;mm hex key (supplied)</td></tr>
+        <tr><th>Case</th><td>Fitted, hinged, magnetic catch</td></tr>
+      </table>
     </section>
     <section>
       <h2>Parts</h2>
       <div class="parts">
         <img src="../src/assets/shop/purfling-marker-adjustments.png" alt="">
         <ol>
-          <li><span class="num">1</span><div><b>Working face</b>Runs against the plate edge, or the body on a viol.</div></li>
-          <li><span class="num">2</span><div><b>Blades</b>Mark the two lines. Set for 1.5&nbsp;mm purfling as supplied.</div></li>
-          <li><span class="num">3</span><div><b>Thumbwheel</b>Sets the margin, 0.5&nbsp;mm per full turn.</div></li>
-          <li><span class="num">4</span><div><b>Locking knob</b>Holds the margin once it is set.</div></li>
-          <li><span class="num">5</span><div><b>Blade clamp screw</b>2&nbsp;mm hex key. Releases the blades.</div></li>
+          <li><span class="num">1</span><div>Working face</div></li>
+          <li><span class="num">2</span><div>Blades</div></li>
+          <li><span class="num">3</span><div>Thumbwheel</div></li>
+          <li><span class="num">4</span><div>Locking knob</div></li>
+          <li><span class="num">5</span><div>Blade clamp screw</div></li>
         </ol>
       </div>
     </section>
@@ -86,46 +96,35 @@
 
   <div class="row">
     <section>
-      <h2>Setting up</h2>
-      <h3 style="margin-top:0">Margin</h3>
-      <p>Undo the locking knob, set the margin with the thumbwheel, and lock it again. The thumbwheel feeds the blades on a fine screw, 0.5&nbsp;mm per turn, so a setting is easy to repeat.</p>
+      <h2>Use and adjustment</h2>
+      <h3 style="margin-top:0">Reference surface</h3>
+      <p>The body hangs below the plate rather than riding on it. Violin family: runs on the plate edge, loose or on the body. Viols: purfled after assembly, running on the body.</p>
+      <h3>Margin</h3>
+      <p>Release the locking knob, set with the thumbwheel, then lock again.</p>
       <div class="note">
-        <b>Undo the locking knob before turning the thumbwheel</b>
-        Turning it with the knob tight can damage the tool. Do the knob up again before putting the marker away, or it won't fit the case.
+        <b>Always release the locking knob before turning the thumbwheel</b>
+        Turning against the lock can damage the tool. The knob must be done up for the marker to fit the case.
       </div>
-   </section>
+      <h3>Before first use</h3>
+      <ul>
+        <li class="dot">Sharpen the blades to suit your work.</li>
+        <li class="dot">The edges of the relief channel may need a light deburr.</li>
+        <li class="dot">Check that the brass face won't mark your work.</li>
+      </ul>
+    </section>
     <section>
-      <h2>Blade setup, end-on, to scale</h2>
+      <h2>Blade configurations</h2>
       <div class="blades">
         <img src="../src/assets/shop/purfling-marker-blades-supplied.png" alt="">
         <img src="../src/assets/shop/purfling-marker-blades-purfling.png" alt="">
       </div>
-      <h3>Blades</h3>
-      <p>Each blade is flat on one side and bevelled on the other, with the sharp edge on the flat side. As supplied, the lines are the combined thickness of the blades apart. For any other purfling, loosen the clamp screw, turn both blades round and clamp a piece of your purfling between them. Scrape that piece back by about 0.1&nbsp;mm first and the purfling will fit the channel.</p>
-
+      <p style="margin-top:2.5mm">End-on, to scale.</p>
+      <p><b>As supplied:</b> bevels inward, cutting edges outward. Spacing is twice the blade thickness, 1.4&nbsp;mm.</p>
+      <p><b>Other widths:</b> slacken the clamp, reverse both blades and clamp a length of your purfling between them as the spacer. Scraping the spacer about 0.1&nbsp;mm undersize gives a channel the purfling fits.</p>
     </section>
   </div>
 
-  <div class="row">
-    <section>
-      <h2>Before first use</h2>
-      <ul>
-        <li class="dot">The blades are supplied unsharpened, so you can sharpen them to suit your work.</li>
-        <li class="dot">The edges of the relief channel in the working face may want a light deburr.</li>
-        <li class="dot">Check that the working face won't mark your instrument, and make a test run on scrap to confirm the setting.</li>
-      </ul>
-      <h3>In the case</h3>
-      <ul>
-        <li class="dot">Purfling marker, fitted with two blades</li>
-        <li class="dot">2&nbsp;mm hex key for the blade clamp</li>
-      </ul>
-    </section>
-    <section>
-      <h2>Background</h2>
-      <p>I found one of these markers at a second-hand tool sale and loved it. My tutor, Shem Mackey, uses two of them together, and I wanted to try that myself, but I couldn't find a second one, so I decided to make them.</p>
-      <p>The design is based on the original by Brian Hart and Shem Mackey, and I make these with the generous permission of Shem Mackey and of Brian's son, Steve Hart.</p>
-    </section>
-  </div>
+  <p class="provenance">Based on the original design by Brian Hart and Shem Mackey, and made with the permission of Shem Mackey and of Brian's son, Steve Hart.</p>
 
   <footer>
     <div><span class="name">Paul Fremantle</span><br>Hand assembled in Britain · chellistrings.co.uk/purfling-marker</div>
