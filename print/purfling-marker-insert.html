@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<!--
+  One-sided A4 insert shipped with the purfling marker. Build the PDF with
+  print/build-insert.sh, which writes purfling-marker-insert.pdf next to this
+  file. Uses the Playfair Display and Inter fonts, installed locally, and the
+  product images from src/assets/shop.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Purfling Marker</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: Inter, sans-serif; font-size: 8.5pt; line-height: 1.4; color: #1a1a1a; }
+  .page { width: 210mm; height: 297mm; padding: 11mm 15mm 0; display: flex; flex-direction: column; overflow: hidden; }
+  .page > * { flex-shrink: 0; }
+  h1, h2 { font-family: 'Playfair Display', serif; font-weight: 400; }
+  h2 { font-size: 13pt; margin-bottom: 2.2mm; padding-bottom: 1.5mm; border-bottom: 0.5mm solid #b8860b; }
+  h3 { font-size: 8.6pt; font-weight: 700; margin: 3mm 0 0.8mm; }
+  p + p { margin-top: 1.6mm; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; margin-top: 4mm; }
+
+  header { display: flex; align-items: center; justify-content: space-between; }
+  header h1 { font-size: 28pt; line-height: 1.1; }
+  header p { color: #4b5563; font-size: 10pt; }
+  .logo { width: 46mm; height: 15.8mm; object-fit: cover; object-view-box: inset(60px 60px 64px 60px); }
+
+  .parts { display: flex; gap: 4mm; align-items: center; }
+  .parts img { width: 36mm; flex-shrink: 0; }
+  .parts ol { list-style: none; font-size: 8pt; line-height: 1.35; }
+  .parts li { display: flex; gap: 2mm; }
+  .parts li + li { margin-top: 1.8mm; }
+  .num { flex-shrink: 0; width: 4.4mm; height: 4.4mm; border-radius: 50%; background: #1a1a1a; color: #fff; font-size: 7pt; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .parts b { display: block; }
+
+  .note { border-left: 1.1mm solid #b8860b; background: #f5f5f0; padding: 2.5mm 3.5mm; margin-top: 3mm; }
+  .note b { display: block; margin-bottom: 0.4mm; }
+  .blades { display: flex; gap: 3mm; }
+  .blades img { width: calc(50% - 1.5mm); }
+
+  ul { list-style: none; }
+  li.dot { padding-left: 3.5mm; position: relative; }
+  li.dot + li.dot { margin-top: 1mm; }
+  li.dot::before { content: ''; position: absolute; left: 0; top: 1.7mm; width: 1.4mm; height: 1.4mm; border-radius: 50%; background: #b8860b; }
+
+  footer { margin: 6mm -15mm 0; margin-top: auto; background: #f5f5f0; padding: 4.5mm 15mm 5.5mm; display: flex; justify-content: space-between; align-items: flex-end; }
+  footer .name { font-family: 'Playfair Display', serif; font-size: 13pt; }
+  footer div { line-height: 1.6; }
+  footer .right { text-align: right; color: #4b5563; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <h1>Purfling Marker</h1>
+      <p>A double-blade purfling marker in solid brass</p>
+    </div>
+    <img class="logo" src="../public/assets/images/chellilogo.png" alt="Chelli Strings">
+  </header>
+
+  <div class="row">
+    <section>
+      <h2>The marker</h2>
+      <p>Run the working face along the edge and the two blades mark both lines of the purfling channel in one pass. Unlike markers that sit on top of the plate with a small lip over the edge, this one is used with its body hanging below the plate.</p>
+      <p>On violins, violas and cellos it runs against the edge of the plate, whether the plate is loose or already on the body. Viols, which have no overhang, are purfled on the body, and the tool runs against the body itself.</p>
+      <p>The working face is slightly convex with a relief channel down the middle, so it bears on the edge at two points and follows irregular edges without rocking.</p>
+    </section>
+    <section>
+      <h2>Parts</h2>
+      <div class="parts">
+        <img src="../src/assets/shop/purfling-marker-adjustments.png" alt="">
+        <ol>
+          <li><span class="num">1</span><div><b>Working face</b>Runs against the plate edge, or the body on a viol.</div></li>
+          <li><span class="num">2</span><div><b>Blades</b>Mark the two lines. Set for 1.5&nbsp;mm purfling as supplied.</div></li>
+          <li><span class="num">3</span><div><b>Thumbwheel</b>Sets the margin, 0.5&nbsp;mm per full turn.</div></li>
+          <li><span class="num">4</span><div><b>Locking knob</b>Holds the margin once it is set.</div></li>
+          <li><span class="num">5</span><div><b>Blade clamp screw</b>2&nbsp;mm hex key. Releases the blades.</div></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+
+  <div class="row">
+    <section>
+      <h2>Setting up</h2>
+      <h3 style="margin-top:0">Margin</h3>
+      <p>Undo the locking knob, set the margin with the thumbwheel, and lock it again. The thumbwheel feeds the blades on a fine screw, 0.5&nbsp;mm per turn, so a setting is easy to repeat.</p>
+      <div class="note">
+        <b>Undo the locking knob before turning the thumbwheel</b>
+        Turning it with the knob tight can damage the tool. Do the knob up again before putting the marker away, or it won't fit the case.
+      </div>
+   </section>
+    <section>
+      <h2>Blade setup, end-on, to scale</h2>
+      <div class="blades">
+        <img src="../src/assets/shop/purfling-marker-blades-supplied.png" alt="">
+        <img src="../src/assets/shop/purfling-marker-blades-purfling.png" alt="">
+      </div>
+      <h3>Blades</h3>
+      <p>Each blade is flat on one side and bevelled on the other, with the sharp edge on the flat side. As supplied, the lines are the combined thickness of the blades apart. For any other purfling, loosen the clamp screw, turn both blades round and clamp a piece of your purfling between them. Scrape that piece back by about 0.1&nbsp;mm first and the purfling will fit the channel.</p>
+
+    </section>
+  </div>
+
+  <div class="row">
+    <section>
+      <h2>Before first use</h2>
+      <ul>
+        <li class="dot">The blades are supplied unsharpened, so you can sharpen them to suit your work.</li>
+        <li class="dot">The edges of the relief channel in the working face may want a light deburr.</li>
+        <li class="dot">Check that the working face won't mark your instrument, and make a test run on scrap to confirm the setting.</li>
+      </ul>
+      <h3>In the case</h3>
+      <ul>
+        <li class="dot">Purfling marker, fitted with two blades</li>
+        <li class="dot">2&nbsp;mm hex key for the blade clamp</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Background</h2>
+      <p>I found one of these markers at a second-hand tool sale and loved it. My tutor, Shem Mackey, uses two of them together, and I wanted to try that myself, but I couldn't find a second one, so I decided to make them.</p>
+      <p>The design is based on the original by Brian Hart and Shem Mackey, and I make these with the generous permission of Shem Mackey and of Brian's son, Steve Hart.</p>
+    </section>
+  </div>
+
+  <footer>
+    <div><span class="name">Paul Fremantle</span><br>Hand assembled in Britain · chellistrings.co.uk/purfling-marker</div>
+    <div class="right">Questions and comments welcome<br>paul@fremantle.org · +44 7740 199 729</div>
+  </footer>
+
+</div>
+</body>
+</html>
